@@ -74,6 +74,8 @@ keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -sto
 
 # Multi component
 
+# Design Livedata
+
 # Handler  out put of this code
 
 `kotlin
